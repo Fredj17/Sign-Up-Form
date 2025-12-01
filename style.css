@@ -1,0 +1,91 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body {
+  background-image: url("images/bg-intro-desktop.png");
+  background-color: hsla(0, 100%, 74%, 0.7);
+}
+.main {
+  margin: 50px auto;
+  gap: 55px;
+}
+h2 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+  font-size: 56px;
+  color: #fff;
+}
+.short-text {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  color: #fff;
+  font-size: 18px;
+}
+
+.text-light {
+  background-color: hsl(248, 32%, 49%);
+  box-shadow: 5px 8px 0 0 rgba(0, 0, 0, 0.4);
+  padding: 5px;
+}
+.text-danger {
+  margin: 0;
+  font-size: 12px;
+}
+input {
+  margin-top: 25px !important;
+  color: hsla(249, 10%, 26%, 0.6);
+}
+input:hover {
+  border: 2px solid hsl(0, 0%, 0%);
+  cursor: pointer;
+}
+button {
+  background-color: hsl(154, 59%, 51%);
+}
+
+.box-2 {
+  width: 500px;
+  padding: 5px;
+}
+.cond {
+  font-size: 10px;
+}
+.term {
+  color: hsl(0, 100%, 74%);
+}
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+@media screen and (max-width: 1040px) {
+  body {
+    background-image: url("images/bg-intro-mobile.png");
+  }
+  .main {
+    flex-direction: column;
+    width: 90%;
+    margin: 20px auto;
+  }
+  .box-2 {
+    width: 100%;
+  }
+  h2 {
+    font-size: 30px;
+    text-align: center;
+    font-weight: 600;
+  }
+  .short-text {
+    font-size: 16px;
+    text-align: center;
+    margin-top: 7px;
+    padding: 0 10px;
+  }
+}
